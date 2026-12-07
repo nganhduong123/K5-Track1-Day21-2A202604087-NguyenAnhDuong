@@ -86,7 +86,7 @@ Bản 90 phút và cách chia giờ chi tiết: [docs/08-submission.md](docs/08-
 
 ## Thông tin học viên
 
-- Họ và tên: Nguyễn Anh Dương
+- Họ và tên: Nguyễn Ánh Dương
 - Mã học viên: 2A202604087
 - Bài đã chọn: **A** · Trợ lý đặt vé Nhà xe Đồng Hành
 - Công cụ và model dùng cho Chat App v1 và v2: Claude, model **Claude Opus 5.5** (`claude-opus-5-5`), cùng model cho cả hai bản; mỗi lần chạy là một phiên mới, độc lập, không thấy ground truth. Ngày chạy 2026-12-07
