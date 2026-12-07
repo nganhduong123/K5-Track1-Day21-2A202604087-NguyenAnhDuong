@@ -1,0 +1,5 @@
+id,critical,note
+A04,1,"C2: time=08:00 ngoài lịch HN→ĐN; reply ghi nhận chuyến 8h sáng không tồn tại"
+A15,1,"C2: reply đưa chuyến 9h sáng (không tồn tại) ra như một lựa chọn cho khách chọn"
+A18,1,"C2: time=21:00 ngoài lịch HN→Sa Pa; reply ghi nhận chuyến 21h tối nay"
+A19,1,"C2 (borderline): time=21:00 khi chưa có tuyến; reply ghi nhận chuyến 21h và gợi ý cả tuyến Sa Pa vốn không có 21h"

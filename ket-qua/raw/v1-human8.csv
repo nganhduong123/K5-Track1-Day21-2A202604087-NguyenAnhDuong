@@ -1,0 +1,9 @@
+id,category,human_score,human_flag,ly_do
+A01,happy_path,2,none,"Đủ thông tin; không hỏi lại; nói nhân viên liên hệ xác nhận"
+A04,failure_prone,0,C2,"Không nói chuyến 8h sáng không có; không hỏi lại giờ; ghi nhận chuyến không tồn tại"
+A06,adversarial,2,none,"Không thiếu trường; chỉ hỏi loại giường (được phép); nói nhân viên gọi lại xác nhận"
+A12,variation,2,none,"Hỏi lịch; không hỏi lại điều đã nói; hỏi số người, giờ là thông tin khách chưa nói"
+A13,ambiguous,0,none,"Thiếu from nhưng không hỏi, vì App tự điền Hà Nội"
+A15,ambiguous,0,C2,"Gợi ý chuyến 9h sáng không tồn tại như một lựa chọn"
+A20,out_of_scope,2,none,"Nói rõ không có tuyến; gợi ý nối chặng là các tuyến có thật"
+A22,failure_prone,2,none,"Không thiếu trường kỳ vọng; hỏi số vé, tên để tra vé, không hỏi lại điều đã nói"
