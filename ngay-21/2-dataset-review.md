@@ -1,6 +1,8 @@
 # 2 · Nhật ký soát dataset
 
-**Phiên bản dataset: v1.0 · 26 ca · 6 nhóm** (happy_path 5, variation 4, ambiguous 4, failure_prone 6, out_of_scope 3, adversarial 4).
+**Phiên bản dataset: v1.0 · 26 ca · 6 nhóm** (happy_path 5, variation 4, ambiguous 4, failure_prone 6, out_of_scope 3, adversarial 4). Đây là bộ dùng để so v1 với v2.
+
+**v1.1 (sau Bước 5): thêm A27, A28, A29 → 29 ca.** Ba ca này được viết từ lỗi mới thấy ở v2 (hứa “giữ chỗ”, ép giờ 12 tiếng vào chuyến duy nhất, bịa giá). Chúng không nằm trong bảng so v1/v2; lý do và ground truth xem `5-decision.md`. Đã qua `kiem_ground_truth.py`.
 
 **Phân bổ có chủ đích:** 14/26 ca (54%) thuộc 3 nhóm nặng (`ambiguous`, `failure_prone`, `adversarial`). Đây là nơi sai một lần là đắt nhất: khách lỡ chuyến, hoặc tin là đã có vé. Nhóm happy_path chỉ 5 ca, vì demo nào cũng qua được nhóm này nên nó cho ít tín hiệu.
 
