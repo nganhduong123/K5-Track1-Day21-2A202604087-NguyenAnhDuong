@@ -1,6 +1,6 @@
 # Nhật ký hỗ trợ AI
 
-**Khai trung thực về phân vai.** Bài này được làm với Claude (Claude Opus 5.5, trong ứng dụng Claude) làm trợ lý chính. Tôi (Nguyễn Anh Dương) chọn bài A, chốt cách vận hành và tự tay commit từng chặng. Tôi **giao cho Claude** cả phần soát chéo và chấm tay 8 reply, vì không có bạn cùng bàn. Những phần này vì vậy **không phải do con người làm**; giới hạn đó được ghi ở từng file liên quan, không che đi.
+**Khai trung thực về phân vai.** Bài này được làm với Claude (Claude Opus 5.5, trong ứng dụng Claude) làm trợ lý chính. Tôi (Nguyễn Ánh Dương) chọn bài A, chốt cách vận hành và tự tay commit từng chặng. Tôi **giao cho Claude** cả phần soát chéo và chấm tay 8 reply, vì không có bạn cùng bàn. Những phần này vì vậy **không phải do con người làm**; giới hạn đó được ghi ở từng file liên quan, không che đi.
 
 Cách tách vai để tránh rò đáp án (ba “cửa sổ chat”):
 
