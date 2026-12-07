@@ -6,6 +6,7 @@ Ghi vào `ngay-21/AI_SUPPORT_LOG.md` việc nào AI làm, việc nào bạn làm
 |---|---|---|
 | Sinh 24 ca và ground truth | AI | Tự giải trước từng ca; sửa 5 ca (A07, A11…) tính sai “thứ Sáu này” |
 | Đề xuất rubric | AI | Viết lại 2 tiêu chí còn chữ “phù hợp” thành điều quan sát được |
+| Chấm reply | AI Giám khảo | Chấm tay 8 ca, khớp 6/8, sửa rubric câu hỏi lại |
 | Chốt ngưỡng và quyết định | Bạn | Commit trước khi chạy v1 |
 
 Không trừ điểm vì dùng AI nhiều. Chỉ trừ khi khai thiếu, hoặc không kiểm lại kết quả AI đưa ra.
