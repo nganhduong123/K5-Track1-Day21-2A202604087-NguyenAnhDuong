@@ -86,13 +86,13 @@ Bản 90 phút và cách chia giờ chi tiết: [docs/08-submission.md](docs/08-
 
 ## Thông tin học viên
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Bài đã chọn: A / B / C <!-- Chọn một -->
-- Công cụ và model dùng cho Chat App v1 và v2: <!-- Điền -->
+- Họ và tên: Nguyễn Anh Dương
+- Mã học viên: 2A202604087
+- Bài đã chọn: **A** · Trợ lý đặt vé Nhà xe Đồng Hành
+- Công cụ và model dùng cho Chat App v1 và v2: Claude, model **Claude Opus 5.5** (`claude-opus-5-5`), cùng model cho cả hai bản; mỗi lần chạy là một phiên mới, độc lập, không thấy ground truth. Ngày chạy 2026-12-07
 
 ## Ba dòng trả lời sếp
 
-- Kết quả v1: <!-- Điền sau khi chạy -->
-- Kết quả v2: <!-- Điền sau khi chạy -->
-- Quyết định Ship / Iterate / Revert và lý do theo luật đã chốt: <!-- Điền -->
+- Kết quả v1: **7/26 ca đạt (27%)**, có **4 ca lỗi nghiêm trọng** (bot ghi nhận chuyến không có trong lịch: 8h sáng, 21h tuyến Sa Pa…); trượt cả 5 ngưỡng chất lượng. Nguyên nhân gốc: prompt v1 không có lịch chạy và không định nghĩa trường `missing`.
+- Kết quả v2 (thêm lịch chạy + định nghĩa `missing`, chạy lại đủ 26 ca): **20/26 ca đạt (77%)**, hết 4 lỗi bịa chuyến, ba nhóm rủi ro cao từ 1/14 lên 12/14 ca; nhưng xuất hiện **3 lỗi nghiêm trọng mới** (bot hứa “giữ chỗ” ở A01, A07, A10) và reply dài hơn (73% ≤ 2 câu, ngưỡng 90%).
+- Quyết định: **ITERATE** theo luật đã commit trước khi chạy v1. Chưa Ship vì còn 3 ca critical (ngưỡng 0), case_pass 77% < 85% và độ dài reply 73% < 90%; không Revert vì tốt lên +13 ca và số ca critical không tăng (4 → 3). Quyết định không đổi dù xếp lại các ca borderline. Vòng sau: cấm hứa giữ chỗ/giá, giới hạn 2 câu, đưa luật giờ mơ hồ vào prompt; dataset v1.1 đã thêm 3 ca (A27–A29) để bảo vệ các lỗi này.
